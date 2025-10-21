@@ -13,7 +13,7 @@ const ServiceCard = ({ data }) => {
 
     return (
       
-        <div className="card w-90 bg-base-300  m-4">
+        <div className="card w-110 bg-base-300  m-4">
             
           
             <div className="h-48">
