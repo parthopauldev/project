@@ -1,0 +1,122 @@
+[
+  {
+    "serviceId": 1,
+    "serviceName": "Certified Puppy Training (4-Week)",
+    "providerName": "The Obedient Hound Academy",
+    "providerEmail": "train@obedienthound.com",
+    "price": 250,
+    "rating": 4.9,
+    "slotsAvailable": 6,
+    "description": "A comprehensive four-week course focusing on basic commands, socialization, and house training for puppies up to 6 months old.",
+    "image": "https://ibb.co.com/MxQ0sfXM",
+    "category": "Training"
+  },
+  {
+    "serviceId": 2,
+    "serviceName": "Standard 30-Minute Dog Walk",
+    "providerName": "City Paws Walkers",
+    "providerEmail": "walk@citypaws.co",
+    "price": 20,
+    "rating": 4.7,
+    "slotsAvailable": 12,
+    "description": "A refreshing 30-minute neighborhood walk, includes fresh water and a treat. GPS tracking provided.",
+    "image": "https://i.postimg.cc/Nj59M63c/dog-walking-service.jpg",
+    "category": "Walking"
+  },
+  {
+    "serviceId": 3,
+    "serviceName": "Premium Full Grooming Package",
+    "providerName": "Sparkle & Shine Pet Spa",
+    "providerEmail": "grooming@sparklespa.net",
+    "price": 75,
+    "rating": 4.9,
+    "slotsAvailable": 3,
+    "description": "Full-service bath, breed-specific haircut, nail trim, ear cleaning, and teeth brushing for medium-sized dogs.",
+    "image": "https://i.postimg.cc/q73T6w4g/dog-grooming-bath.jpg",
+    "category": "Grooming"
+  },
+  {
+    "serviceId": 4,
+    "serviceName": "Overnight Pet Sitting (In-Home)",
+    "providerName": "Trusty Home Pet Sitters",
+    "providerEmail": "book@trustypet.com",
+    "price": 85,
+    "rating": 4.8,
+    "slotsAvailable": 2,
+    "description": "A sitter stays in your home overnight, providing companionship, feeding, and up to three walks per day.",
+    "image": "https://i.postimg.cc/j5P2wG4x/in-home-pet-sitting.jpg",
+    "category": "Sitting"
+  },
+  {
+    "serviceId": 5,
+    "serviceName": "Veterinary Wellness Checkup",
+    "providerName": "Happy Tails Vet Clinic",
+    "providerEmail": "contact@happytailsvet.org",
+    "price": 60,
+    "rating": 4.6,
+    "slotsAvailable": 8,
+    "description": "Routine physical examination, consultation on diet and health, and vaccine boosters available upon request.",
+    "image": "https://i.postimg.cc/c4Hk9TfV/vet-checkup.jpg",
+    "category": "Health"
+  },
+  {
+    "serviceId": 6,
+    "serviceName": "Doggy Daycare Full Day Pass",
+    "providerName": "The Bark Park",
+    "providerEmail": "play@thebarkpark.com",
+    "price": 45,
+    "rating": 4.5,
+    "slotsAvailable": 20,
+    "description": "Full-day supervision (8 hours) with structured play, rest areas, and constant staff interaction in a large, secure facility.",
+    "image": "https://i.postimg.cc/r6vS2Z9m/doggy-daycare-play.jpg",
+    "category": "Daycare"
+  },
+  {
+    "serviceId": 7,
+    "serviceName": "Advanced Behavior Modification",
+    "providerName": "Zen Canine Trainers",
+    "providerEmail": "zen@caninetrainers.net",
+    "price": 150,
+    "rating": 5.0,
+    "slotsAvailable": 1,
+    "description": "One-on-one session addressing complex issues like separation anxiety, aggression, and reactivity. Requires initial consultation.",
+    "image": "https://i.postimg.cc/pV1zL9jB/behavior-training.jpg",
+    "category": "Training"
+  },
+  {
+    "serviceId": 8,
+    "serviceName": "Dental Cleaning & Breath Freshner",
+    "providerName": "MouthGuard Pet Services",
+    "providerEmail": "info@mouthguardpets.co",
+    "price": 35,
+    "rating": 4.7,
+    "slotsAvailable": 5,
+    "description": "Non-anesthetic dental brushing, plaque removal, and a long-lasting breath freshening treatment.",
+    "image": "https://i.postimg.cc/7gLqW8S2/dog-dental-care.jpg",
+    "category": "Grooming"
+  },
+  {
+    "serviceId": 9,
+    "serviceName": "Weekend Adventure Hike (3 Hours)",
+    "providerName": "Trail Blazers Dog Group",
+    "providerEmail": "hike@trailblazers.com",
+    "price": 55,
+    "rating": 4.9,
+    "slotsAvailable": 7,
+    "description": "Three-hour guided hike on scenic trails. Limited group size ensures safety and maximum fun. Includes pick-up/drop-off service.",
+    "image": "https://i.postimg.cc/QC0n8d2L/dog-hiking-group.jpg",
+    "category": "Walking"
+  },
+  {
+    "serviceId": 10,
+    "serviceName": "Cat Drop-in Feeding & Play",
+    "providerName": "Feline Friends Sitters",
+    "providerEmail": "cats@felinefriends.com",
+    "price": 25,
+    "rating": 4.8,
+    "slotsAvailable": 10,
+    "description": "A 20-minute drop-in visit to refresh food/water, clean the litter box, and provide play time for cats.",
+    "image": "https://i.postimg.cc/t9B1wXqY/cat-sitter-visit.jpg",
+    "category": "Sitting"
+  }
+]

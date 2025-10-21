@@ -1,9 +1,10 @@
-import React from 'react';
+
 
 const ServiceDetailsPage = () => {
+
     return (
         <div>
-            this is servicedeatilpage
+           servicedetailpage
         </div>
     );
 };

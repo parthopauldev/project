@@ -4,7 +4,7 @@ import Container from '../Container/Container';
 import Footer from '../Components/Footer';
 import Home from '../Pages/Home';
 
-const HomeLayout = () => {
+const Root = () => {
     return (
         <div className='flex flex-col'>
             {/* Header Section  */}
@@ -14,7 +14,7 @@ const HomeLayout = () => {
             </header>
             {/* Main Section  */}
             <Container>
-            <main className=' h-screen' >
+            <main className='min-h-screen' >
 <Home></Home>
             </main>
 
@@ -29,4 +29,4 @@ const HomeLayout = () => {
     );
 };
 
-export default HomeLayout;
+export default Root;
