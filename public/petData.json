@@ -20,7 +20,7 @@
     "rating": 4.7,
     "slotsAvailable": 12,
     "description": "A refreshing 30-minute neighborhood walk, includes fresh water and a treat. GPS tracking provided.",
-    "image": "https://i.postimg.cc/Nj59M63c/dog-walking-service.jpg",
+    "image": "https://ibb.co.com/MxQ0sfXM",
     "category": "Walking"
   },
   {
@@ -32,7 +32,8 @@
     "rating": 4.9,
     "slotsAvailable": 3,
     "description": "Full-service bath, breed-specific haircut, nail trim, ear cleaning, and teeth brushing for medium-sized dogs.",
-    "image": "https://i.postimg.cc/q73T6w4g/dog-grooming-bath.jpg",
+   "image": "https://ibb.co.com/MxQ0sfXM",
+
     "category": "Grooming"
   },
   {
@@ -44,7 +45,8 @@
     "rating": 4.8,
     "slotsAvailable": 2,
     "description": "A sitter stays in your home overnight, providing companionship, feeding, and up to three walks per day.",
-    "image": "https://i.postimg.cc/j5P2wG4x/in-home-pet-sitting.jpg",
+    "image": "https://ibb.co.com/MxQ0sfXM",
+
     "category": "Sitting"
   },
   {
@@ -56,7 +58,8 @@
     "rating": 4.6,
     "slotsAvailable": 8,
     "description": "Routine physical examination, consultation on diet and health, and vaccine boosters available upon request.",
-    "image": "https://i.postimg.cc/c4Hk9TfV/vet-checkup.jpg",
+    "image": "https://ibb.co.com/MxQ0sfXM",
+
     "category": "Health"
   },
   {
@@ -68,7 +71,7 @@
     "rating": 4.5,
     "slotsAvailable": 20,
     "description": "Full-day supervision (8 hours) with structured play, rest areas, and constant staff interaction in a large, secure facility.",
-    "image": "https://i.postimg.cc/r6vS2Z9m/doggy-daycare-play.jpg",
+    "image": "https://ibb.co.com/MxQ0sfXM",
     "category": "Daycare"
   },
   {
@@ -80,7 +83,7 @@
     "rating": 5.0,
     "slotsAvailable": 1,
     "description": "One-on-one session addressing complex issues like separation anxiety, aggression, and reactivity. Requires initial consultation.",
-    "image": "https://i.postimg.cc/pV1zL9jB/behavior-training.jpg",
+    "image": "https://ibb.co.com/MxQ0sfXM",
     "category": "Training"
   },
   {
@@ -91,8 +94,9 @@
     "price": 35,
     "rating": 4.7,
     "slotsAvailable": 5,
+
     "description": "Non-anesthetic dental brushing, plaque removal, and a long-lasting breath freshening treatment.",
-    "image": "https://i.postimg.cc/7gLqW8S2/dog-dental-care.jpg",
+    "image": "https://ibb.co.com/MxQ0sfXM",
     "category": "Grooming"
   },
   {
@@ -103,8 +107,10 @@
     "price": 55,
     "rating": 4.9,
     "slotsAvailable": 7,
+
+   "image": "https://ibb.co.com/MxQ0sfXM",
+    
     "description": "Three-hour guided hike on scenic trails. Limited group size ensures safety and maximum fun. Includes pick-up/drop-off service.",
-    "image": "https://i.postimg.cc/QC0n8d2L/dog-hiking-group.jpg",
     "category": "Walking"
   },
   {
@@ -116,7 +122,8 @@
     "rating": 4.8,
     "slotsAvailable": 10,
     "description": "A 20-minute drop-in visit to refresh food/water, clean the litter box, and provide play time for cats.",
-    "image": "https://i.postimg.cc/t9B1wXqY/cat-sitter-visit.jpg",
+    "image": "https://ibb.co.com/MxQ0sfXM",
+   
     "category": "Sitting"
   }
 ]

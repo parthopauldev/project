@@ -3,6 +3,7 @@ import Header from '../Components/Header';
 import Container from '../Container/Container';
 import Footer from '../Components/Footer';
 import Home from '../Pages/Home';
+import { Outlet } from 'react-router';
 
 const Root = () => {
     return (
@@ -15,7 +16,7 @@ const Root = () => {
             {/* Main Section  */}
             <Container>
             <main className='min-h-screen' >
-<Home></Home>
+<Outlet></Outlet>
             </main>
 
             </Container>

@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router';
 
 const ServiceCard = ({ data }) => {
   
@@ -44,9 +45,9 @@ const ServiceCard = ({ data }) => {
               
                 <div className="card-actions justify-end">
                   
-                    <button className="btn btn-primary btn-sm">
+                    <Link to='/service' className="btn btn-primary btn-sm">
                         View Details
-                    </button>
+                    </Link>
                 </div>
             </div>
         </div>

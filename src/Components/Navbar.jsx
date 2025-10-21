@@ -5,8 +5,8 @@ import logo from '../assets/logo.png'
 const Navbar = () => {
   let links = <div className='space-x-3'>
     <NavLink to='/'>Home</NavLink>
-    <NavLink to='/Services'>Services</NavLink>
-    <NavLink to='/My Profile
+    <NavLink to='/service'>Services</NavLink>
+    <NavLink to='/Profile
 '>My Profile
 </NavLink>x
   </div>
