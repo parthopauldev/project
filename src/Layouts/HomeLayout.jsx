@@ -2,6 +2,7 @@ import React from 'react';
 import Header from '../Components/Header';
 import Container from '../Container/Container';
 import Footer from '../Components/Footer';
+import Home from '../Pages/Home';
 
 const HomeLayout = () => {
     return (
@@ -14,7 +15,7 @@ const HomeLayout = () => {
             {/* Main Section  */}
             <Container>
             <main className=' h-screen' >
-fgteg
+<Home></Home>
             </main>
 
             </Container>
