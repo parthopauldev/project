@@ -4,6 +4,7 @@ import { Link } from 'react-router';
 const ServiceCard = ({ data }) => {
   
     const { 
+        serviceId,
         serviceName, 
         price, 
         rating, 
@@ -45,7 +46,7 @@ const ServiceCard = ({ data }) => {
               
                 <div className="card-actions justify-end">
                   
-                    <Link to='/service' className="btn btn-primary btn-sm">
+                    <Link to={`/service/${serviceId}`} className="btn btn-primary btn-sm">
                         View Details
                     </Link>
                 </div>

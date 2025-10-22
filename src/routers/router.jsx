@@ -5,6 +5,8 @@ import Service from "../Pages/Service";
 import Login from "../Pages/Login";
 import Signup from "../Pages/Signup";
 import Profile from "../Pages/Profile";
+import ServiceCardDetails from "../Components/serviceLayout/ServiceCardDetails";
+import Loader from './../Pages/Loader';
 
 const router = createBrowserRouter([
   {
@@ -18,6 +20,12 @@ const router = createBrowserRouter([
       {
         path: '/service',
         element:<Service></Service>
+      },
+      {
+        path: '/service/:id',
+        element: <ServiceCardDetails></ServiceCardDetails>,
+        loader: () => fetch('/petData.json'),
+        hydrateFallbackElement:<Loader></Loader>
       },
       {
         path: '/login',
