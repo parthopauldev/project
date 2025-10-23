@@ -1,20 +1,42 @@
 import React, { use, useState } from 'react';
-import { Link } from 'react-router';
+import { Link, useNavigate } from 'react-router';
 import { AuthContext } from '../Provider/AuthProvider';
+import { toast } from 'react-toastify';
 
 const Signup = () => {
-  let [error,setError]=useState('')
-  let{createUser,setUser}=use(AuthContext)
+  let navigate=useNavigate()
+  let [error, setError] = useState('')
+  let [nameError,setNameError]=useState('')
+  let [passwordError,setPasswordError]=useState('')
+  let{createUser,setUser,updateUser}=use(AuthContext)
   let handleSignup = (e) => {
     e.preventDefault()
     let form = e.target;
+    let name = form.name.value;
+    let photo = form.photo.value;
     let email = form.email.value;
     let password = form.password.value;
+  if (name.length < 4) {
+    return setNameError('Your Name will be more than 4 Word')
+  }
+  if (password.length < 6) {
+    return setPasswordError('Your password will be more than 6 Word')
+  }
     createUser(email, password)
       .then((result) => {
         let user = result.user
-        setUser({user})
-        form.reset()
+        updateUser({ displayName: name, photoURL: photo })
+          .then(() => {
+            setUser({ ...user, displayName: name, photoURL: photo })
+            toast('you are signup in')
+            form.reset()
+            navigate('/')
+          })
+          .catch((e) => {
+            toast(e.message)
+            setUser(user)
+          
+        })
       })
       .catch(err => {
       setError(err.message)
@@ -34,19 +56,33 @@ const Signup = () => {
               <form onSubmit={handleSignup} >
 
         <fieldset className="fieldset">
-          <label className="label">Email</label>
-          <input type="email " name='email' className="input" placeholder="Email" />
+{/* name  */}
+                  <label className="label">Name</label>
+                  <input type="text " name='name' className="input" placeholder="Name" required />
+                  {
+                    nameError && <p className='text-error'>{ nameError}</p>
+                  }
+{/* email  */}
+                  <label className="label">Photo URL</label>
+          <input type="text " name='photo' className="input" placeholder="Photo URL" required />
+{/* email  */}
+                  <label className="label">Email</label>
+          <input type="email " name='email' className="input" placeholder="Email" required />
+                  {/* password  */}
           <label className="label">Password</label>
-          <input type="password" name='password' className="input" placeholder="Password" />
+                  <input type="password" name='password' className="input" placeholder="Password" required/>
+                  {
+                    passwordError && <p className='text-error'>{ passwordError}</p>
+                  }
           <div><a className="link link-hover">Forgot password?</a></div>
                         <button type='submit' className="btn btn-neutral mt-4">Login</button>
                         
                     </fieldset>
               </form>
                                     <p className="font-semibold text-center py-5">
-            Allready  Have An Account ?
+            Allready  Have An Account ?{' '}
             <Link className="text-secondary" to="/login">
-              Login
+              Login 
             </Link>
           </p>
               {
