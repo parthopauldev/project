@@ -108,8 +108,8 @@ const Navbar = () => {
                             <Link to="/login" className="btn">
                                 Login
                             </Link>
-                            <Link to="/signup" className="btn">
-                                Signup
+                            <Link to="/register" className="btn">
+                                Register
                             </Link>
                         </div>
                     )}

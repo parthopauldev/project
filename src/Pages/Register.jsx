@@ -3,7 +3,7 @@ import { Link, useNavigate } from 'react-router';
 import { AuthContext } from '../Provider/AuthProvider';
 import { toast } from 'react-toastify';
 
-const Signup = () => {
+const Register = () => {
   let navigate=useNavigate()
   let [error, setError] = useState('')
   let [nameError,setNameError]=useState('')
@@ -51,7 +51,7 @@ const Signup = () => {
     
    
     <div className="card bg-base-100 w-full mx-auto py-5  max-w-sm shrink-0 shadow-2xl">
-        <h1 className="text-5xl font-bold text-center">Signup now!</h1>
+        <h1 className="text-5xl font-bold text-center">Register now!</h1>
             <div className="card-body">
               <form onSubmit={handleSignup} >
 
@@ -96,4 +96,4 @@ const Signup = () => {
     );
 };
 
-export default Signup;
+export default Register;

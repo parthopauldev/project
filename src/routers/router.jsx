@@ -3,11 +3,11 @@ import Root from "../Layouts/Root";
 import Home from "../Pages/Home";
 import Service from "../Pages/Service";
 import Login from "../Pages/Login";
-import Signup from "../Pages/Signup";
 import Profile from "../Pages/Profile";
 import ServiceCardDetails from "../Components/serviceLayout/ServiceCardDetails";
 import Loader from './../Pages/Loader';
 import PrivateRoute from "../Provider/privateRoute";
+import Register from "../Pages/Register";
 
 const router = createBrowserRouter([
   {
@@ -35,8 +35,8 @@ const router = createBrowserRouter([
         element:<Login></Login>
       },
       {
-        path: '/signup',
-        element:<Signup></Signup>
+        path: '/register',
+        element:<Register></Register>
       },
       {
         path: '/profile',

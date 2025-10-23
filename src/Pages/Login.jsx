@@ -5,7 +5,7 @@ import { toast } from 'react-toastify';
 
 const Login = () => {
   let [error, setError] = useState('');
-  let { login } = use(AuthContext);
+  let { login,loginWithGoogle} = use(AuthContext);
   let navigate=useNavigate()
   let location = useLocation()
   let handleLogin = (e) => {
@@ -26,7 +26,18 @@ const Login = () => {
         setError(err.message)
             
       })
-  }  
+  } 
+  let handleLoginWithGoogle = () => {
+    toast('fvfbf')
+    loginWithGoogle()
+      .then(result => {
+         toast('You are logged in')
+             navigate(`${location.state?location.state:'/'}`)
+      })
+      .catch(err => {
+      setError(err.message)
+    })
+  }
     return (
         <div className='h-screen  flex items-center' >
         
@@ -47,6 +58,8 @@ const Login = () => {
                         
                     </fieldset>
             </form>
+            <button onClick={handleLoginWithGoogle} className="btn btn-outline btn-primary">Login With Google</button>
+
                                         <p className='font-semibold text-center pt-5'>Dont’t Have An Account ?{"  "}  <Link className='text-secondary' to='/signup'>Signup</Link> </p>
 
       </div>
