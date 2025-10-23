@@ -22,7 +22,7 @@ const AuthProvider = ({children}) => {
     }
     
 
-
+// observer 
     useEffect(() => {
         let unSubscribe = onAuthStateChanged(auth, (currentUser) => {
             setUser(currentUser);
