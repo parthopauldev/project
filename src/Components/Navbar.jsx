@@ -66,12 +66,13 @@ const Navbar = () => {
           <ul className="menu menu-horizontal px-1">{links}</ul>
         </div>
         <div className="navbar-end">
-          <Link to="/login" className="btn">
-            Login
-          </Link>
-          <Link onClick={handleLogout} className="btn">
+          {user? <Link onClick={handleLogout} className="btn">
             Logout
-          </Link>
+          </Link>: <Link to="/login" className="btn">
+            Login
+          </Link>}
+         
+         
         </div>
       </div>
     </div>
