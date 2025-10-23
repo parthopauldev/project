@@ -5,7 +5,6 @@ import { toast } from 'react-toastify';
 
 const Register = () => {
   let navigate=useNavigate()
-  let [error, setError] = useState('')
   let [nameError,setNameError]=useState('')
   let [passwordError,setPasswordError]=useState('')
   let{createUser,setUser,updateUser}=use(AuthContext)
@@ -20,8 +19,18 @@ const Register = () => {
     return setNameError('Your Name will be more than 4 Word')
   }
   if (password.length < 6) {
-    return setPasswordError('Your password will be more than 6 Word')
-  }
+    return setPasswordError('Your password will be more than 6 Word');
+} else if (!/[A-Z]/.test(password)) {
+    
+    return setPasswordError('Your password must contain at least one uppercase letter.');
+} else if (!/[a-z]/.test(password)) {
+   
+    return setPasswordError('Your password must contain at least one lowercase letter.');
+} else {
+  
+    setPasswordError(''); 
+    
+}
     createUser(email, password)
       .then((result) => {
         let user = result.user
@@ -39,7 +48,7 @@ const Register = () => {
         })
       })
       .catch(err => {
-      setError(err.message)
+      toast(err.message)
     })
 }
 
@@ -62,7 +71,7 @@ const Register = () => {
                   {
                     nameError && <p className='text-error'>{ nameError}</p>
                   }
-{/* email  */}
+{/* photo url  */}
                   <label className="label">Photo URL</label>
           <input type="text " name='photo' className="input" placeholder="Photo URL" required />
 {/* email  */}
@@ -85,10 +94,7 @@ const Register = () => {
               Login 
             </Link>
           </p>
-              {
-                error&&<p className='text-error'>{error}
-                </p>
-}
+             
       </div>
     </div>
   </div>

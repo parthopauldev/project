@@ -4,7 +4,6 @@ import { AuthContext } from '../Provider/AuthProvider';
 import { toast } from 'react-toastify';
 
 const Login = () => {
-  let [error, setError] = useState('');
   let { login,loginWithGoogle} = use(AuthContext);
   let navigate=useNavigate()
   let location = useLocation()
@@ -23,19 +22,19 @@ const Login = () => {
       })
 
       .catch(err => {
-        setError(err.message)
+       toast(err.message)
             
       })
   } 
   let handleLoginWithGoogle = () => {
-    toast('fvfbf')
+   
     loginWithGoogle()
       .then(result => {
          toast('You are logged in')
              navigate(`${location.state?location.state:'/'}`)
       })
       .catch(err => {
-      setError(err.message)
+     toast(err.message)
     })
   }
     return (
