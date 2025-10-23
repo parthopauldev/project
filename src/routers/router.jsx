@@ -8,6 +8,8 @@ import ServiceCardDetails from "../Components/serviceLayout/ServiceCardDetails";
 import Loader from './../Pages/Loader';
 import PrivateRoute from "../Provider/privateRoute";
 import Register from "../Pages/Register";
+import UpdateProfile from "../Pages/updateProfile";
+import ResetPassword from "../Pages/ResetPassword";
 
 const router = createBrowserRouter([
   {
@@ -40,9 +42,20 @@ const router = createBrowserRouter([
       },
       {
         path: '/profile',
-        element:<PrivateRoute> <Profile></Profile></PrivateRoute>
+        element: <PrivateRoute> <Profile></Profile></PrivateRoute>,
+       
+        
         
       }
+      ,
+       {
+            path: '/profile/updateProfile',
+            element:<UpdateProfile></UpdateProfile>
+          },
+       {
+            path: '/login/resetPassword',
+            element:<ResetPassword></ResetPassword>
+          }
     ]
   },
 ]);

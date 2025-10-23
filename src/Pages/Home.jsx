@@ -5,6 +5,7 @@ import TipsSection from '../Components/homeLayout/WinterCareCard';
 import ServiceDetailsPage from './ServiceDetailsPage';
 import Loader from './Loader';
 import PetExpert from '../Components/homeLayout/PetExpert';
+import SuccessStories from '../Components/homeLayout/SuccessStories';
 
 const Home = () => {
     return (
@@ -31,6 +32,10 @@ const Home = () => {
             <section>
 
            <PetExpert></PetExpert>
+            </section>
+            {/* section 5  */}
+            <section>
+                <SuccessStories></SuccessStories>
             </section>
         </div>
     );

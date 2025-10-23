@@ -5,7 +5,6 @@ import { toast } from 'react-toastify';
 
 const Register = () => {
   let navigate=useNavigate()
-  let [nameError,setNameError]=useState('')
   let [passwordError,setPasswordError]=useState('')
   let{createUser,setUser,updateUser}=use(AuthContext)
   let handleSignup = (e) => {
@@ -15,9 +14,7 @@ const Register = () => {
     let photo = form.photo.value;
     let email = form.email.value;
     let password = form.password.value;
-  if (name.length < 4) {
-    return setNameError('Your Name will be more than 4 Word')
-  }
+  
   if (password.length < 6) {
     return setPasswordError('Your password will be more than 6 Word');
 } else if (!/[A-Z]/.test(password)) {
@@ -68,9 +65,7 @@ const Register = () => {
 {/* name  */}
                   <label className="label">Name</label>
                   <input type="text " name='name' className="input" placeholder="Name" required />
-                  {
-                    nameError && <p className='text-error'>{ nameError}</p>
-                  }
+                 
 {/* photo url  */}
                   <label className="label">Photo URL</label>
           <input type="text " name='photo' className="input" placeholder="Photo URL" required />
@@ -91,7 +86,7 @@ const Register = () => {
                                     <p className="font-semibold text-center py-5">
             Allready  Have An Account ?{' '}
             <Link className="text-secondary" to="/login">
-              Login 
+              Register
             </Link>
           </p>
              

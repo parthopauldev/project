@@ -1,5 +1,5 @@
 
-import { createUserWithEmailAndPassword, getAuth, GoogleAuthProvider, onAuthStateChanged, signInWithEmailAndPassword, signInWithPopup, signOut, updateProfile, } from "firebase/auth";
+import { createUserWithEmailAndPassword, getAuth, GoogleAuthProvider, onAuthStateChanged, sendPasswordResetEmail, signInWithEmailAndPassword, signInWithPopup, signOut, updateProfile, } from "firebase/auth";
 import { app } from "../firebase/firebase.config";
 import { createContext, useEffect, useState } from "react";
 export let AuthContext = createContext()
@@ -32,6 +32,8 @@ const AuthProvider = ({children}) => {
     let loginWithGoogle = () => {
         return signInWithPopup(auth, provider)
     }
+    // Forgot Password function
+    const resetPassword = (email) => sendPasswordResetEmail(auth, email);
 // observer 
     useEffect(() => {
         let unSubscribe = onAuthStateChanged(auth, (currentUser) => {
@@ -49,7 +51,8 @@ const AuthProvider = ({children}) => {
         login,
         logout,
         updateUser,
-        loginWithGoogle
+        loginWithGoogle,
+        resetPassword
     };
     
 
