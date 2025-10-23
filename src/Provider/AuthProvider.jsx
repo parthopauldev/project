@@ -1,5 +1,5 @@
 
-import { createUserWithEmailAndPassword, getAuth, signInWithEmailAndPassword } from "firebase/auth";
+import { createUserWithEmailAndPassword, getAuth, onAuthStateChanged, signInWithEmailAndPassword, signOut } from "firebase/auth";
 import { app } from "../firebase/firebase.config";
 import { createContext, useEffect, useState } from "react";
 export let AuthContext = createContext()
@@ -16,16 +16,25 @@ const AuthProvider = ({children}) => {
     let login = (email,password) => {
         return signInWithEmailAndPassword(auth,email,password)
     }
+    // logout 
+    let logout = () => {
+        return signOut(auth)
+    }
     
 
 
-    useEffect(() => { }, [])
+    useEffect(() => {
+        let unSubscribe = onAuthStateChanged(auth, (currentUser => {
+            setUser
+        }))
+     }, [])
     
     let authData = {
         user,
         setUser,
         createUser,
         login,
+        logout,
     };
     
 
