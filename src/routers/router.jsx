@@ -10,6 +10,7 @@ import PrivateRoute from "../Provider/privateRoute";
 import Register from "../Pages/Register";
 import UpdateProfile from "../Pages/updateProfile";
 import ResetPassword from "../Pages/ResetPassword";
+import ErrorPage from "../Pages/ErrorPage";
 
 const router = createBrowserRouter([
   {
@@ -55,6 +56,10 @@ const router = createBrowserRouter([
        {
             path: '/login/resetPassword',
             element:<ResetPassword></ResetPassword>
+          },
+       {
+            path: '/*',
+            element:<ErrorPage></ErrorPage>
           }
     ]
   },

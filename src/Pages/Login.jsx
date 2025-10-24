@@ -2,8 +2,11 @@ import React, { use, useState } from 'react';
 import { Link, Navigate, useLocation, useNavigate } from 'react-router';
 import { AuthContext } from '../Provider/AuthProvider';
 import { toast } from 'react-toastify';
+import { IoEyeSharp } from 'react-icons/io5';
+import { FaEyeSlash } from 'react-icons/fa';
 
 const Login = () => {
+  let [showPassword,setShowPassword]=useState(false)
   let { login,loginWithGoogle} = use(AuthContext);
   let navigate=useNavigate()
   let location = useLocation()
@@ -50,8 +53,20 @@ const Login = () => {
         <fieldset className="fieldset">
           <label className="label">Email</label>
           <input type="email" name='email' className="input" placeholder="Email" />
-          <label className="label">Password</label>
-          <input type="password" name='password' className="input" placeholder="Password" />
+          {/* <label className="label">Password</label>
+                <input type="password" name='password' className="input" placeholder="Password" /> */}
+                 <div className='text-2xl relative'>
+                
+                                    <input type={showPassword?'text':'password'} name='password' className="input" placeholder="Password" required />
+                                    <div onClick={()=>setShowPassword(!showPassword)} className='absolute right-6 bottom-2'>
+                                      {
+                showPassword?<IoEyeSharp className='text-2xl ' />:<FaEyeSlash className='text-2xl' />
+                
+                                    
+                                      }
+                                   </div>
+                
+                                  </div>
           <div><Link to='/login/resetPassword' className="link link-hover">Forgot password?</Link></div>
                         <button type='submit' className="btn btn-neutral mt-4">Login</button>
                         

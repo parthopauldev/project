@@ -2,8 +2,11 @@ import React, { use, useState } from 'react';
 import { Link, useNavigate } from 'react-router';
 import { AuthContext } from '../Provider/AuthProvider';
 import { toast } from 'react-toastify';
+import { IoEyeSharp } from 'react-icons/io5';
+import { FaEyeSlash } from 'react-icons/fa';
 
 const Register = () => {
+  let [showPassword,setShowPassword]=useState(false)
   let navigate=useNavigate()
   let [passwordError,setPasswordError]=useState('')
   let{createUser,setUser,updateUser}=use(AuthContext)
@@ -73,20 +76,31 @@ const Register = () => {
                   <label className="label">Email</label>
           <input type="email " name='email' className="input" placeholder="Email" required />
                   {/* password  */}
-          <label className="label">Password</label>
-                  <input type="password" name='password' className="input" placeholder="Password" required/>
+                  <label className="label">Password</label>
+                  <div className='text-2xl relative'>
+
+                    <input type={showPassword?'text':'password'} name='password' className="input" placeholder="Password" required />
+                    <div onClick={()=>setShowPassword(!showPassword)} className='absolute right-6 bottom-2'>
+                      {
+showPassword?<IoEyeSharp className='text-2xl ' />:<FaEyeSlash className='text-2xl' />
+
+                    
+                      }
+                   </div>
+
+                  </div>
                   {
                     passwordError && <p className='text-error'>{ passwordError}</p>
                   }
           <div><a className="link link-hover">Forgot password?</a></div>
-                        <button type='submit' className="btn btn-neutral mt-4">Login</button>
+                        <button type='submit' className="btn btn-neutral mt-4">Register</button>
                         
                     </fieldset>
               </form>
                                     <p className="font-semibold text-center py-5">
             Allready  Have An Account ?{' '}
             <Link className="text-secondary" to="/login">
-              Register
+             Login
             </Link>
           </p>
              
