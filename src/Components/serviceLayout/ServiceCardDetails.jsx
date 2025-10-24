@@ -6,7 +6,7 @@ const ServiceCardDetails = () => {
     let [petDetail,setPetDetail]=useState({})
     let { id } = useParams();
     let data = useLoaderData();
-    console.log(data,id);
+   
     useEffect(( ) => {
           let newPetDetail = data.find((item) => item.serviceId == id)
         setPetDetail(newPetDetail)

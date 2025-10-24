@@ -17,7 +17,7 @@ const Login = () => {
     let form = e.target;
     let email = form.email.value;
     let password = form.password.value;
-    console.log(email, password);
+   
     login(email, password)
       .then((result) => {
        
