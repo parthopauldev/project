@@ -1,16 +1,30 @@
-# React + Vite
+## WarmPaws – Pet Care in Winter
+A specialized platform built with React and Firebase to ensure pets stay warm, safe, and healthy throughout the cold season.
+Meta,Detail
+Live Site URL,https://pet-care-auth-6a44d.web.app/
+Project Theme,Winter Pet Care Services
+Technology Focus,"React, Firebase Auth, Protected Routes"
+## Key Features
+This Single Page Application (SPA) is built to be fast, secure, and user-friendly.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Secure Authentication: Full Firebase support for Email/Password and Google sign-in/sign-up.
 
-Currently, two official plugins are available:
+Protected Routes: Service details are restricted. Users are redirected to the login page and then returned to their intended route after successful authentication.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+No Reload Errors (SPA): The application ensures zero errors on route reloads, maintaining the user's logged-in state.
 
-## React Compiler
+Profile Management: Users can update their Name and Image URL via the My Profile page using the updateProfile() method.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Data Display: Home page features dynamic cards showing winter pet care services loaded from local JSON data.
 
-## Expanding the ESLint configuration
+Input Validation: Registration includes validation for password length, uppercase, and lowercase letters.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# Used Technologies & Packages
+
+Core,React.js
+Styling,"Tailwind CSS, DaisyUI"
+Routing,React Router DOM
+Authentication,Firebase (using Environment Variables)
+Animation/Slider,"AOS, Swiper.js"
+Notifications,react-hot-toast
+Icons,React Icons
