@@ -33,7 +33,7 @@ const PetExpert = () => {
                 
             
                 <div className="text-center mb-10">
-                    <h1 className="text-4xl font-extrabold text-gray-800 mb-2">
+                    <h1 className="text-4xl font-extrabold text-primary mb-2">
                         Meet Our Expert Vets 
                     </h1>
                     <p className="text-lg text-gray-500">
@@ -60,11 +60,11 @@ const PetExpert = () => {
                             <div className="card-body items-center text-center p-6">
                                 
                               
-                                <h2 className="card-title text-2xl font-bold text-gray-800">{expert.name}</h2>
+                                <h2 className="card-title text-2xl font-bold text-primary">{expert.name}</h2>
                                 <p className="text-sm text-gray-500 mb-2">{expert.experience}</p>
                                 
                               
-                                <div className="badge badge-lg badge-secondary font-semibold text-white mb-3">
+                                <div className="badge badge-lg badge-secondary bg-primary font-semibold text-white mb-3">
                                     {expert.specialty}
                                 </div>
 
@@ -73,7 +73,7 @@ const PetExpert = () => {
                                 
                               
                                 <div className="card-actions">
-                                    <button className="btn btn-sm btn-primary btn-outline">
+                                    <button className="btn btn-sm border-primary text-primary btn-primary btn-outline">
                                         Book Consultation
                                     </button>
                                 </div>

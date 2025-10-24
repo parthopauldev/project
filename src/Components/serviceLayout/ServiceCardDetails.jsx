@@ -25,18 +25,18 @@ category
 
  
       
-        <div className="card w-2/3 bg-base-300 mx-auto  m-4">
+        <div className="card w-2/3 bg-base-300 mx-auto p-5  m-4">
             
           
-            <div className="h-48">
-                <img  src={image}   alt='' className="w-full h-full object-cover"  />
+            <div className="h-66 ">
+                <img  src={image}   alt='' className="w-full rounded-[10px] h-full object-cover"  />
             </div>
             
             <div className="card-body p-5">
                 
                
                 <div className="flex justify-between items-start mb-2">
-                    <h2 className="card-title text-lg font-bold text-gray-800">
+                    <h2 className="card-title text-lg text-primary font-bold text-gray-800">
                         {serviceName}
                     </h2>
                     <p className="text-xl font-extrabold text-success ml-4">${price}</p>
@@ -56,9 +56,7 @@ category
               
                 <div className="card-actions justify-end">
                   
-                    <Link to={`/service/${serviceId}`} className="btn btn-primary btn-sm">
-                        View Details
-                    </Link>
+                   
                 </div>
             </div>
         </div>

@@ -19,10 +19,10 @@ const Navbar = () => {
     };
     
     let links = (
-        <div className="space-x-3">
-            <NavLink to="/">Home</NavLink>
-            <NavLink to="/service">Services</NavLink>
-            <NavLink to="/Profile">
+        <div className="space-x-3 flex flex-col sm:flex-row text-xl font-semibold">
+            <NavLink to="/" className=' hover:bg-primary hover:text-white text-primary rounded-xl py-2 px-3'>Home</NavLink>
+            <NavLink to="/service" className='text-primary hover:bg-primary hover:text-white rounded-xl py-2 px-3'>Services</NavLink>
+            <NavLink to="/Profile" className='text-primary hover:bg-primary hover:text-white rounded-xl py-2 px-3'>
                 My Profile
             </NavLink>
         </div>
@@ -56,10 +56,10 @@ const Navbar = () => {
                             {links}
                         </ul>
                     </div>
-                    <div className="flex justify-center items-center">
-                        <img className="h-14 w-14" src={logo} alt="Pet Care Logo" />
-                        <Link className="btn btn-ghost text-xl" to="/">Pet Care</Link>
-                    </div>
+                    <Link to='/' className="flex justify-center left-2 items-center">
+                        <img className="h-18 w-19" src={logo} alt="" />
+                        
+                    </Link>
                 </div>
                 <div className="navbar-center hidden lg:flex">
                     <ul className="menu menu-horizontal px-1">{links}</ul>
@@ -78,7 +78,7 @@ const Navbar = () => {
                                 <img
                                     className="w-10 h-10 rounded-full cursor-pointer" 
                                     src={user.photoURL || 'default-avatar-url'}
-                                    alt={user.displayName || 'User Profile'}
+                                    alt=''
                                 />
 
                                 {isHovering && (
@@ -99,16 +99,16 @@ const Navbar = () => {
                                 )}
                             </div>
 
-                            <Link onClick={handleLogout} className="btn btn-sm sm:btn-md">
+                            <Link onClick={handleLogout} className=" btn text-xl hover:bg-primary text-primary hover:text-white btn-sm sm:btn-md">
                                 Logout
                             </Link>
                         </div>
                     ) : (
                         <div className="space-x-3">
-                            <Link to="/login" className="btn">
+                            <Link to="/login" className="btn text-xl hover:bg-primary text-primary hover:text-white">
                                 Login
                             </Link>
-                            <Link to="/register" className="btn">
+                            <Link to="/register" className="btn text-xl hover:bg-primary text-primary hover:text-white">
                                 Register
                             </Link>
                         </div>

@@ -9,7 +9,7 @@ import SuccessStories from '../Components/homeLayout/SuccessStories';
 
 const Home = () => {
     return (
-        <div>
+        <div className='space-y-[80px]'>
             {/* section 1 */}
             <section>
 

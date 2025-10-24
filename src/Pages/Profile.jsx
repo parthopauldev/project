@@ -1,6 +1,7 @@
 import React, { use } from 'react';
 import { AuthContext } from '../Provider/AuthProvider';
 import { Link } from 'react-router';
+import Loader from './Loader';
 
 const Profile = () => {
     const { user } = use(AuthContext);
@@ -14,7 +15,7 @@ const Profile = () => {
   
 
     if (!user) {
-        return <div className="flex justify-center items-center h-screen">Loading profile...</div>;
+        return <Loader></Loader>;
     }
 
     return (
@@ -29,9 +30,9 @@ const Profile = () => {
                     </div>
                 </div>
                 
-                <div className="card-body items-center text-center p-6">
+                <div className="card-body items-center text-primary text-center p-6">
                  
-                    <h2 className="card-title text-3xl font-bold text-primary mb-2">
+                    <h2 className=" text-3xl text-primary font-bold  mb-2">
                         {displayName}
                     </h2>
                     
@@ -48,7 +49,7 @@ const Profile = () => {
 
                  
                     <div className=" mt-6">
-                        <Link to='/profile/updateProfile' className="btn btn-secondary btn-outline">
+                        <Link to='/profile/updateProfile' className="btn btn-secondary border-primary hover:bg-primary hover:text-white text-primary btn-outline">
                           Update profile
                         </Link>
                     </div>

@@ -10,7 +10,7 @@ import Loader from '../Pages/Loader';
 const Root = () => {
      let {state}=useNavigation()
     return (
-        <div className='flex flex-col'>
+        <div className='flex flex-col '>
             {/* Header Section  */}
             <header>
                 <Header></Header>

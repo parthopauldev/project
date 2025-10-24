@@ -2,9 +2,10 @@ import React, { use } from 'react';
 import { AuthContext } from '../Provider/AuthProvider';
 import { useNavigate } from 'react-router';
 import { toast } from 'react-toastify';
+import Loader from './Loader';
 
 const ResetPassword = () => {
-     let { resetPassword } = use(AuthContext)
+     let { resetPassword,loader } = use(AuthContext)
     let navigate =useNavigate()
     let handleResetPassword = (e) => {
           e.preventDefault()
@@ -21,7 +22,8 @@ const ResetPassword = () => {
       const errorMessage = error.message;
       toast(errorMessage)
   });
-    }
+  }
+  if (loader) return <Loader></Loader>
     return (
         <div className='h-screen flex items-center '>
       

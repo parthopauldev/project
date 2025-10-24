@@ -14,15 +14,16 @@ const WinterCareCard = () => {
     ];
 
     return (
-      
+        <div>
+
+        <h2 className="text-3xl font-extrabold text-primary  tracking-tight">
+                    Winter Care Tips for Pets
+                </h2>
         <div className="card w-full  bg-base-200 shadow-xl mx-auto my-8  border border-base-300">
             
        
-            <div className="card-title p-6 bg-primary text-primary-content rounded-t-xl flex items-center">
+            <div className="card-title p-6  text-primary-content rounded-t-xl flex items-center">
                 <span className="text-3xl mr-3">❄️</span>
-                <h2 className="text-2xl font-extrabold tracking-tight">
-                    Winter Care Tips for Pets
-                </h2>
             </div>
             
           
@@ -34,10 +35,10 @@ const WinterCareCard = () => {
                 
                 <div className="space-y-4">
                     {tipsData.map((tip, index) => (
-                        <div key={index} className="flex items-start p-3 bg-white rounded-lg shadow-sm border-l-4 border-secondary">
+                        <div key={index} className="flex items-start p-3 bg-white rounded-lg shadow-sm border-l-4 border-primary">
                             <span className="text-2xl mr-3 mt-1 ">{tip.icon}</span>
                             <div>
-                                <h4 className="font-bold text-lg text-gray-800">{tip.title}</h4>
+                                <h4 className="font-bold text-lg text-primary">{tip.title}</h4>
                                 <p className="text-sm text-gray-600">{tip.detail}</p>
                             </div>
                         </div>
@@ -46,6 +47,7 @@ const WinterCareCard = () => {
 
                
             </div>
+        </div>
         </div>
     );
 };

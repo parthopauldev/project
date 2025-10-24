@@ -1,13 +1,13 @@
 [
   {
     "serviceId": 1,
-    "serviceName": "Certified Puppy Training (4-Week)",
+    "serviceName": "Certified Puppy Training ",
     "providerName": "The Obedient Hound Academy",
     "providerEmail": "train@obedienthound.com",
     "price": 250,
     "rating": 4.9,
     "slotsAvailable": 6,
-    "description": "A comprehensive four-week course focusing on basic commands, socialization, and house training for puppies up to 6 months old.",
+    "description": "A comprehensive four-week course focusing on basic commands, socialization.",
     "image": "https://i.postimg.cc/zG3PdMmV/download.jpg",
     "category": "Training"
   },
